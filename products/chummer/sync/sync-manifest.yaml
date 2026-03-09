@@ -1,0 +1,31 @@
+product: chummer
+canonical_source: chummer-design
+mirrors:
+- repo: chummer-core-engine
+  target: .codex-design/product
+  sources:
+  - README.md
+  - products/chummer/PROGRAM_MILESTONES.yaml
+  - products/chummer/CONTRACT_SETS.yaml
+  - products/chummer/GROUP_BLOCKERS.md
+- repo: chummer-presentation
+  target: .codex-design/product
+  sources:
+  - README.md
+  - products/chummer/PROGRAM_MILESTONES.yaml
+  - products/chummer/CONTRACT_SETS.yaml
+  - products/chummer/GROUP_BLOCKERS.md
+- repo: chummer.run-services
+  target: .codex-design/product
+  sources:
+  - README.md
+  - products/chummer/PROGRAM_MILESTONES.yaml
+  - products/chummer/CONTRACT_SETS.yaml
+  - products/chummer/GROUP_BLOCKERS.md
+- repo: chummer-play
+  target: .codex-design/product
+  sources:
+  - README.md
+  - products/chummer/PROGRAM_MILESTONES.yaml
+  - products/chummer/CONTRACT_SETS.yaml
+  - products/chummer/GROUP_BLOCKERS.md

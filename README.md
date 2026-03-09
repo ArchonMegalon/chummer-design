@@ -1,0 +1,28 @@
+# chummer-design
+
+Canonical cross-repo design front door for Project Chummer.
+
+Start here for:
+- product vision and current architecture
+- repo ownership and dependency boundaries
+- current group blockers and milestone truth
+- contract canon and migration phases
+- review-guidance templates that Fleet mirrors into code repos
+
+## Repo map
+- `products/chummer/README.md`: program entry point
+- `products/chummer/VISION.md`: product and release direction
+- `products/chummer/ARCHITECTURE.md`: current repo graph and seam rules
+- `products/chummer/PROGRAM_MILESTONES.yaml`: active group milestone source
+- `products/chummer/CONTRACT_SETS.yaml`: current contract canon registry
+- `products/chummer/GROUP_BLOCKERS.md`: current group blockers
+- `products/chummer/OWNERSHIP_MATRIX.md`: repo authority map
+- `products/chummer/review/*.md`: review-guidance templates for code repos
+- `products/chummer/sync/*.yaml`: Fleet mirror rules and publish manifest
+
+## Workflow
+1. Designers, architects, program managers, contract stewards, and auditors update this repo.
+2. Approved design changes become canonical here.
+3. Fleet syncs the relevant approved subset into affected code repos under local mirror paths.
+4. Workers and GitHub reviews use the local mirrored guidance in each code repo.
+5. Auditor checks drift between central design, local mirrors, and code.

@@ -1,0 +1,7 @@
+publish_on:
+- approved_design_change
+mirror_paths:
+- .codex-design/product
+- .codex-design/review
+review_guidance_source: products/chummer/review
+enforce_local_mirror_before_review: true
