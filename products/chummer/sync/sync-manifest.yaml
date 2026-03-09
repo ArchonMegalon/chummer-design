@@ -1,6 +1,14 @@
 
 product: chummer
 canonical_source: chummer-design
+canonical_entrypoints:
+  - README.md
+  - products/chummer/README.md
+  - products/chummer/ARCHITECTURE.md
+publish_contract:
+  approval_required: true
+  publish_subset_only: true
+  destination_root: .codex-design
 mirrors:
   - repo: chummer-core-engine
     product_target: .codex-design/product

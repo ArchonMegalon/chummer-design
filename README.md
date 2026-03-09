@@ -9,6 +9,11 @@ Start here for:
 - contract canon and migration phases
 - review-guidance templates that Fleet mirrors into code repos
 
+## Front door rule
+- Approved cross-repo design becomes canonical in this repo first.
+- Code repos consume approved mirrored subsets under local `.codex-design/` paths.
+- Workers and GitHub review should read the local mirror for repo work, then trace back here for canon when needed.
+
 ## Repo map
 - `products/chummer/README.md`: program entry point
 - `products/chummer/VISION.md`: product and release direction
@@ -23,7 +28,7 @@ Start here for:
 ## Workflow
 1. Designers, architects, program managers, contract stewards, and auditors update this repo.
 2. Approved design changes become canonical here.
-3. Fleet syncs the relevant approved subset into affected code repos under local mirror paths.
-4. Workers and GitHub reviews use the local mirrored guidance in each code repo.
-5. Auditor checks drift between central design, local mirrors, and code.
+3. Fleet publishes only the affected subset into each code repo under `.codex-design/product`, `.codex-design/repo`, and `.codex-design/review`.
+4. Repo-local mirrors become the worker and GitHub review entry point for implementation decisions.
+5. Auditor checks drift between central canon, repo-local mirrors, and code.
 - `products/chummer/projects/*.md`: repo-specific implementation scopes mirrored into code repos

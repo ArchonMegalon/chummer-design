@@ -1,0 +1,12 @@
+mode: append
+items:
+- Add milestone mapping or executable queue work for The new design repo exists, but
+  it still needs repo-local mirror publishing into code repos for workers and GitHub
+  review..
+- Finish milestone coverage modeling for design so ETA and completion truth are no
+  longer partial.
+- Add milestone mapping or executable queue work for Ownership matrix, contract canon,
+  blockers, and milestone truth still need to be kept current as the Chummer split
+  wave progresses..
+- Add milestone mapping or executable queue work for Review-guidance templates still
+  need to be mirrored into the relevant code repos before review becomes fully design-aware..
