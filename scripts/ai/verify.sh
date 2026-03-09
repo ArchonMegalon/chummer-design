@@ -13,7 +13,15 @@ for path in \
   products/chummer/GROUP_BLOCKERS.md \
   products/chummer/OWNERSHIP_MATRIX.md \
   products/chummer/sync/sync-manifest.yaml \
-  products/chummer/sync/publish-rules.yaml; do
+  products/chummer/sync/publish-rules.yaml \
+  products/chummer/projects/core.md \
+  products/chummer/projects/presentation.md \
+  products/chummer/projects/run-services.md \
+  products/chummer/projects/play.md \
+  products/chummer/projects/ui-kit.md \
+  products/chummer/projects/hub-registry.md \
+  products/chummer/projects/design.md \
+  products/chummer/review/hub-registry.AGENTS.template.md; do
   test -f "$repo_root/$path"
 done
 echo ok

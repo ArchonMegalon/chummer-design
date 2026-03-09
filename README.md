@@ -26,3 +26,4 @@ Start here for:
 3. Fleet syncs the relevant approved subset into affected code repos under local mirror paths.
 4. Workers and GitHub reviews use the local mirrored guidance in each code repo.
 5. Auditor checks drift between central design, local mirrors, and code.
+- `products/chummer/projects/*.md`: repo-specific implementation scopes mirrored into code repos
