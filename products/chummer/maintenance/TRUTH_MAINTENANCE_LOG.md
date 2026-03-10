@@ -211,7 +211,7 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-04 `done`: removed stale duplicate queue-overlay lines for the already-materialized ownership/contract/blocker/milestone scope from `.codex-studio/published/QUEUE.generated.yaml` (both "Publish or append runnable backlog..." and "Add milestone mapping or executable queue work..." variants).
 - WL-D009-05 `done`: removed stale queue-overlay line "Finish milestone coverage modeling for design so ETA and completion truth are no longer partial." because milestone coverage is already complete via `WL-D006`.
 - WL-D009-06 `done`: no canonical truth-file deltas were required in `OWNERSHIP_MATRIX.md`, `CONTRACT_SETS.yaml`, `GROUP_BLOCKERS.md`, or `PROGRAM_MILESTONES.yaml` for this slice.
-- WL-D009-07 `done`: `scripts/ai/set-status.sh` is not present in this repo; verification will be executed via `bash scripts/ai/verify.sh` before completion handoff.
+- WL-D009-07 `done`: `scripts/ai/set-status.sh` is not present in this repo; verification executed via `bash scripts/ai/verify.sh` (result: `ok`) before completion handoff.
 
 ### WL-D009 Cycle 2026-03-10X (operator: codex, system re-entry)
 - WL-D009-01 `done`: executed required startup reads (`products/chummer/ARCHITECTURE.md`, `WORKLIST.md`, `.codex-studio/published/QUEUE.generated.yaml`, `AGENTS.md`) and inspected repository state before edits.
@@ -247,3 +247,12 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-04 `done`: removed stale generic queue-overlay duplication for review-guidance template mirror scope from `.codex-studio/published/QUEUE.generated.yaml` while keeping explicit runnable items.
 - WL-D009-05 `done`: confirmed worklist mapping remains active and non-duplicative (`WORKLIST.md`: `WL-D007` blocked only on media-factory provisioning; `WL-D010` blocked pending provisioning).
 - Tooling note: `scripts/ai/set-status.sh` is not present in this repo; verification executed via `bash scripts/ai/verify.sh` for closeout.
+
+### WL-D009 Cycle 2026-03-10AB (operator: codex, system re-entry)
+- WL-D009-01 `done`: executed required startup reads (`products/chummer/ARCHITECTURE.md`, `WORKLIST.md`, `.codex-studio/published/QUEUE.generated.yaml`, `AGENTS.md`) and inspected repository state before edits.
+- WL-D009-02 `done`: incorporated required unread feedback files in provided oldest-first order for this slice: `feedback/2026-03-10-082708-audit-task-11676.md`, then `feedback/2026-03-10-082708-audit-task-11679.md`.
+- WL-D009-03 `done`: revalidated uncovered scope for split-wave truth maintenance is already materially mapped to executable backlog via `WORKLIST.md` `WL-D009` and milestone mapping `P4` -> `WL-D009` in `products/chummer/PROGRAM_MILESTONES.yaml`.
+- WL-D009-04 `done`: revalidated uncovered scope for repo-local mirror publishing is already materially mapped to executable backlog via `WORKLIST.md` `WL-D008` and milestone mapping `P4` -> `WL-D008` in `products/chummer/PROGRAM_MILESTONES.yaml`.
+- WL-D009-05 `done`: removed stale duplicate generic queue-overlay lines for already-materialized ownership/contract/blocker/milestone maintenance scope, milestone-coverage-complete scope (`WL-D006`), and repo-local mirror publishing scope from `.codex-studio/published/QUEUE.generated.yaml` while retaining explicit runnable backlog items.
+- WL-D009-06 `done`: no additional canonical truth-file deltas were required in `products/chummer/OWNERSHIP_MATRIX.md`, `products/chummer/CONTRACT_SETS.yaml`, `products/chummer/GROUP_BLOCKERS.md`, or `products/chummer/PROGRAM_MILESTONES.yaml` for this slice.
+- WL-D009-07 `done`: `scripts/ai/set-status.sh` is not present in this repo; verification executed via `bash scripts/ai/verify.sh` (result: `ok`) before completion handoff.
