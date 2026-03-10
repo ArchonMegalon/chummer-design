@@ -51,7 +51,7 @@ mirrors:
     repo_target: .codex-design/repo/IMPLEMENTATION_SCOPE.md
     repo_source: products/chummer/projects/run-services.md
     review_target: .codex-design/review/REVIEW_CONTEXT.md
-    review_source: products/chummer/review/hub.AGENTS.template.md
+    review_source: products/chummer/review/run-services.AGENTS.template.md
   - repo: chummer-play
     product_target: .codex-design/product
     product_sources:

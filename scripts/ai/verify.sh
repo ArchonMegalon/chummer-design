@@ -21,6 +21,11 @@ for path in \
   products/chummer/projects/ui-kit.md \
   products/chummer/projects/hub-registry.md \
   products/chummer/projects/design.md \
+  products/chummer/review/core.AGENTS.template.md \
+  products/chummer/review/presentation.AGENTS.template.md \
+  products/chummer/review/run-services.AGENTS.template.md \
+  products/chummer/review/play.AGENTS.template.md \
+  products/chummer/review/ui-kit.AGENTS.template.md \
   products/chummer/review/hub-registry.AGENTS.template.md; do
   test -f "$repo_root/$path"
 done
