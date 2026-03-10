@@ -102,3 +102,12 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-06 `done`: revalidated active queue mapping for WL-D009 in both `WORKLIST.md` and `products/chummer/PROGRAM_MILESTONES.yaml` (`P4`, status `in_progress`, backlog `products/chummer/sync/TRUTH_MAINTENANCE_BACKLOG.md`).
 - WL-D009-07 `done`: published dated no-change delta notes for this cycle; no canonical truth-file edits were required beyond this log entry.
 - Feedback incorporation (oldest-first for this slice): reviewed `feedback/2026-03-09-design-repo-front-door.md` then `feedback/2026-03-09-185354-audit-task-11676.md`; both remain materially satisfied by current maintenance execution (`WL-D009`) plus executable mirror backlog mapping (`WL-D007`, `WL-D008`, `WL-D010`).
+
+### WL-D009 Cycle 2026-03-10K (operator: codex, system re-entry)
+- WL-D009-01 `done`: executed required startup reads (`products/chummer/ARCHITECTURE.md`, `WORKLIST.md`, `.codex-studio/published/QUEUE.generated.yaml`, `AGENTS.md`) and inspected repository state before edits.
+- WL-D009-02 `done`: incorporated feedback oldest-first for this slice (`feedback/2026-03-09-design-repo-front-door.md`, `feedback/2026-03-09-185354-audit-task-11676.md`); no new canonical delta was required beyond current executable mirror backlog/worklist mapping.
+- WL-D009-03 `done`: executed WL-D010 preflight check and confirmed `/docker/chummercomplete/chummer-media-factory` is still missing, so publish/checksum/closeout steps remain blocked pending provisioning.
+- WL-D009-04 `done`: updated `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md` to reflect current blocked statuses for `WL-D010-01..05` with dated preflight evidence and explicit unblock conditions.
+- WL-D009-05 `done`: updated `WORKLIST.md` status for `WL-D010` from `queued` to `blocked` to match executable queue truth and current provisioning state.
+- WL-D009-06 `done`: `scripts/ai/set-status.sh` is not present in this repo; requirement was followed by recording status transitions directly in canonical queue docs.
+- WL-D009-07 `done`: ran `bash scripts/ai/verify.sh` for this cycle before completion handoff.
