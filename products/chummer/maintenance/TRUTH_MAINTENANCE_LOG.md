@@ -161,3 +161,11 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-04 `done`: removed stale queue overlay item "Finish milestone coverage modeling for design so ETA and completion truth are no longer partial." from `.codex-studio/published/QUEUE.generated.yaml` to prevent re-queueing already completed scope.
 - WL-D009-05 `done`: confirmed remaining queue entries still map to unresolved executable backlog (`WL-D007`, `WL-D008`, `WL-D009`, `WL-D010`) and require no new milestone-registry rows.
 - WL-D009-06 `done`: `scripts/ai/set-status.sh` is not present in this repo; status tracking remains captured in canonical queue/worklist/log docs.
+
+### WL-D009 Cycle 2026-03-10R (operator: codex, system re-entry)
+- WL-D009-01 `done`: executed required startup reads (`products/chummer/ARCHITECTURE.md`, `WORKLIST.md`, `.codex-studio/published/QUEUE.generated.yaml`, `AGENTS.md`) and inspected repository state before edits.
+- WL-D009-02 `done`: incorporated unread feedback oldest-first for this slice focus (`feedback/2026-03-09-design-repo-front-door.md`, then `feedback/2026-03-09-185354-audit-task-11676.md`).
+- WL-D009-03 `done`: revalidated that "repo-local mirror publishing into code repos for workers and GitHub review" is already materially mapped as milestone `P4` executable queue item `WL-D008` in `products/chummer/PROGRAM_MILESTONES.yaml`, with runnable backlog in `products/chummer/sync/LOCAL_MIRROR_PUBLISH_BACKLOG.md`.
+- WL-D009-04 `done`: removed stale duplicate queue-overlay lines for this already-materialized scope from `.codex-studio/published/QUEUE.generated.yaml` ("Publish or append runnable backlog..." and "Add milestone mapping or executable queue work..." variants).
+- WL-D009-05 `done`: reconfirmed no new worklist row is required because unresolved work remains actively tracked under `WL-D008` (`blocked`) with current evidence in `products/chummer/sync/LOCAL_MIRROR_PUBLISH_EVIDENCE.md`.
+- WL-D009-06 `done`: `scripts/ai/set-status.sh` is not present in this repo; status progression is recorded directly in canonical queue/worklist/maintenance docs.
