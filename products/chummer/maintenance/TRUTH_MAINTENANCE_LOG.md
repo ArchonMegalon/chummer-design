@@ -203,3 +203,12 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-03 `done`: revalidated review-guidance mirror scope for this slice and confirmed runnable backlog is already materialized in `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_BACKLOG.md` (`WL-D007`) plus unblock queue `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md` (`WL-D010`).
 - WL-D009-04 `done`: confirmed active worklist mapping remains explicit and non-duplicative in `WORKLIST.md` (`WL-D007` blocked on `chummer-media-factory` provisioning; `WL-D010` blocked until provisioning lands).
 - WL-D009-05 `done`: `scripts/ai/set-status.sh` is not available in this repo; status progression for this slice remains captured in canonical queue/worklist/maintenance docs.
+
+### WL-D009 Cycle 2026-03-10W (operator: codex, system re-entry)
+- WL-D009-01 `done`: executed required startup reads (`products/chummer/ARCHITECTURE.md`, `WORKLIST.md`, `.codex-studio/published/QUEUE.generated.yaml`, `AGENTS.md`) and inspected repository state before edits.
+- WL-D009-02 `done`: incorporated required unread feedback in provided order: `feedback/2026-03-09-185355-audit-task-11682.md` then `feedback/2026-03-09-185355-audit-task-11677.md`.
+- WL-D009-03 `done`: revalidated that split-wave ownership/contract/blocker/milestone truth scope is already materially mapped to executable backlog via `WORKLIST.md` `WL-D009` and `products/chummer/sync/TRUTH_MAINTENANCE_BACKLOG.md`.
+- WL-D009-04 `done`: removed stale duplicate queue-overlay lines for the already-materialized ownership/contract/blocker/milestone scope from `.codex-studio/published/QUEUE.generated.yaml` (both "Publish or append runnable backlog..." and "Add milestone mapping or executable queue work..." variants).
+- WL-D009-05 `done`: removed stale queue-overlay line "Finish milestone coverage modeling for design so ETA and completion truth are no longer partial." because milestone coverage is already complete via `WL-D006`.
+- WL-D009-06 `done`: no canonical truth-file deltas were required in `OWNERSHIP_MATRIX.md`, `CONTRACT_SETS.yaml`, `GROUP_BLOCKERS.md`, or `PROGRAM_MILESTONES.yaml` for this slice.
+- WL-D009-07 `done`: `scripts/ai/set-status.sh` is not present in this repo; verification will be executed via `bash scripts/ai/verify.sh` before completion handoff.
