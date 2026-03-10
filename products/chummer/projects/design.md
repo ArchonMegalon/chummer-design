@@ -52,3 +52,24 @@ This repo is only healthy when a worker can answer these questions without guess
 * D4 release governance
 * D5 ADR / decision memory
 * D6 finished lead designer
+
+
+## External tools governance
+
+`chummer-design` must classify each external tool as:
+
+* runtime-adjacent orchestration
+* runtime-adjacent media
+* human-ops / projection
+* research / eval
+* non-product utility
+
+No external tool is architecturally accepted until:
+
+* owning repo is assigned
+* adapter boundary is defined
+* provenance requirements are defined
+* system-of-record rule is defined
+* kill-switch rule is defined
+* rollout milestone is defined
+
