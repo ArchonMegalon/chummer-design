@@ -4,4 +4,4 @@ items:
 - Publish or append runnable backlog for Review-guidance templates still need to be mirrored into the relevant code repos before review becomes fully design-aware..
 - Execute WL-D009 split-wave truth-maintenance backlog from `products/chummer/sync/TRUTH_MAINTENANCE_BACKLOG.md` and append current-cycle change/no-change evidence in `products/chummer/maintenance/TRUTH_MAINTENANCE_LOG.md`.
 - Publish or append runnable backlog for The new design repo exists, but it still needs repo-local mirror publishing into code repos for workers and GitHub review..
-- Add milestone mapping or executable queue work for The new design repo exists, but it still needs repo-local mirror publishing into code repos for workers and GitHub review..
+- Execute WL-D008 local-mirror publish backlog from `products/chummer/sync/LOCAL_MIRROR_PUBLISH_BACKLOG.md` and publish per-repo evidence for WL-D008-01 through WL-D008-07.
