@@ -92,7 +92,7 @@ groups:
     - milestone_id: P4
       worklist_id: WL-D007
       objective: Mirror review-guidance templates into each code repo so review runs against repo-local canon.
-      status: queued
+      status: blocked
       backlog_ref: products/chummer/sync/REVIEW_TEMPLATE_MIRROR_BACKLOG.md
     - milestone_id: P4
       worklist_id: WL-D008
