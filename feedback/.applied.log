@@ -5,3 +5,5 @@
 2026-03-10 2026-03-09-185354-audit-task-11676.md revalidated during WL-D009 truth-maintenance cycle 2026-03-10B; milestone/backlog mapping for repo-local mirror publication remains present via WL-D008.
 2026-03-10 2026-03-09-design-repo-front-door.md revalidated during WL-D009 truth-maintenance cycle 2026-03-10E; ownership/contract/blocker/milestone truth queue remains active and current.
 2026-03-10 2026-03-09-185354-audit-task-11676.md revalidated during WL-D009 truth-maintenance cycle 2026-03-10E; executable milestone mapping remains explicit with WL-D009 state moved to in_progress.
+2026-03-10 2026-03-09-design-repo-front-door.md revalidated during WL-D007 publish-evidence refresh cycle 2026-03-10F; per-repo review-template mirror evidence remains current with updated destination refs and unchanged checksum parity.
+2026-03-10 2026-03-09-185354-audit-task-11676.md revalidated during WL-D007 publish-evidence refresh cycle 2026-03-10F; uncovered scope remains materialized via executable WL-D007 backlog with WL-D007-07 still blocked on missing media-factory repo provisioning.
