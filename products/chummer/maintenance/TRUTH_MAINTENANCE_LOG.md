@@ -212,3 +212,10 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-05 `done`: removed stale queue-overlay line "Finish milestone coverage modeling for design so ETA and completion truth are no longer partial." because milestone coverage is already complete via `WL-D006`.
 - WL-D009-06 `done`: no canonical truth-file deltas were required in `OWNERSHIP_MATRIX.md`, `CONTRACT_SETS.yaml`, `GROUP_BLOCKERS.md`, or `PROGRAM_MILESTONES.yaml` for this slice.
 - WL-D009-07 `done`: `scripts/ai/set-status.sh` is not present in this repo; verification will be executed via `bash scripts/ai/verify.sh` before completion handoff.
+
+### WL-D009 Cycle 2026-03-10X (operator: codex, system re-entry)
+- WL-D009-01 `done`: executed required startup reads (`products/chummer/ARCHITECTURE.md`, `WORKLIST.md`, `.codex-studio/published/QUEUE.generated.yaml`, `AGENTS.md`) and inspected repository state before edits.
+- WL-D009-02 `done`: processed unread feedback files oldest-first and confirmed this slice focus (`project.uncovered_scope` on repo-local mirror publishing) is represented by executable backlog mapping `P4` -> `WL-D008` with backlog `products/chummer/sync/LOCAL_MIRROR_PUBLISH_BACKLOG.md`.
+- WL-D009-03 `done`: removed stale generic queue-overlay entries for "The new design repo exists, but it still needs repo-local mirror publishing into code repos for workers and GitHub review." from `.codex-studio/published/QUEUE.generated.yaml` to avoid re-queueing already-materialized scope.
+- WL-D009-04 `done`: revalidated that actionable queue work remains present via the explicit runnable item "Execute WL-D008 local-mirror publish backlog...".
+- WL-D009-05 `done`: `scripts/ai/set-status.sh` is not available in this repo; status progression continues to be captured directly in canonical queue/worklist/maintenance docs.
