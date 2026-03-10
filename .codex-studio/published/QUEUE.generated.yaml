@@ -1,5 +1,6 @@
 mode: prepend
 items:
+- Re-run WL-D007-01..06 from `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_BACKLOG.md` by republishing repo-matched review templates into sibling repos once `.codex-design/review` write access is restored, then append updated checksum evidence in `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_PUBLISH_EVIDENCE.md`.
 - Execute `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md` (WL-D010-01..05) to close remaining review-template mirror scope, then append cycle evidence in `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_PUBLISH_EVIDENCE.md`.
 - Execute remaining WL-D007 review-template mirror backlog item WL-D007-07 (chummer-media-factory) after repo provisioning, then append publish evidence in `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_PUBLISH_EVIDENCE.md`.
 - Execute WL-D009 split-wave truth-maintenance backlog from `products/chummer/sync/TRUTH_MAINTENANCE_BACKLOG.md` and append current-cycle change/no-change evidence in `products/chummer/maintenance/TRUTH_MAINTENANCE_LOG.md`.
