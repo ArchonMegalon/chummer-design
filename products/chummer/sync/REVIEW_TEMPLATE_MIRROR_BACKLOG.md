@@ -33,4 +33,4 @@ Completion gate:
 3. No repo uses a mismatched review template file.
 
 Current blocker and owner:
-- WL-D007-07 owner: fleet/repo-provisioning; unblock by provisioning `/docker/chummercomplete/chummer-media-factory` and publishing `.codex-design/review/REVIEW_CONTEXT.md` from `products/chummer/review/media-factory.AGENTS.template.md`.
+- WL-D007-07 owner: fleet/repo-provisioning; unblock by provisioning `/docker/chummercomplete/chummer-media-factory` and then executing `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md`.

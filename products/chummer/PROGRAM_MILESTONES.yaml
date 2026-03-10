@@ -104,3 +104,8 @@ groups:
       objective: Keep ownership matrix, contract canon, blockers, and milestone truth current throughout the split wave with dated maintenance updates.
       status: queued
       backlog_ref: products/chummer/sync/TRUTH_MAINTENANCE_BACKLOG.md
+    - milestone_id: P4
+      worklist_id: WL-D010
+      objective: Execute the media-factory review-template mirror unblock queue so review guidance reaches repo-local parity as soon as provisioning is available.
+      status: queued
+      backlog_ref: products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md
