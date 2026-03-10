@@ -1,170 +1,78 @@
-
 product: chummer
-canonical_source: chummer-design
-canonical_entrypoints:
-  - README.md
+canonical_source_repo: chummer-design
+
+common_product_sources: &common_product_sources
   - products/chummer/README.md
+  - products/chummer/VISION.md
   - products/chummer/ARCHITECTURE.md
-  - products/chummer/adrs/README.md
-publish_contract:
-  approval_required: true
-  publish_subset_only: true
-  destination_root: .codex-design
+  - products/chummer/ROADMAP.md
+  - products/chummer/LEAD_DESIGNER_OPERATING_MODEL.md
+  - products/chummer/PROGRAM_MILESTONES.yaml
+  - products/chummer/CONTRACT_SETS.yaml
+  - products/chummer/GROUP_BLOCKERS.md
+  - products/chummer/OWNERSHIP_MATRIX.md
+
+common_review_source: &common_review_source products/chummer/review/GENERIC_REVIEW_CHECKLIST.md
+
 mirrors:
   - repo: chummer-core-engine
     product_target: .codex-design/product
-    product_sources:
-      - products/chummer/README.md
-      - products/chummer/VISION.md
-      - products/chummer/ARCHITECTURE.md
-      - products/chummer/adrs/README.md
-      - products/chummer/adrs/ADR-0001-contract-plane-canon.md
-      - products/chummer/PROGRAM_MILESTONES.yaml
-      - products/chummer/CONTRACT_SETS.yaml
-      - products/chummer/GROUP_BLOCKERS.md
-      - products/chummer/OWNERSHIP_MATRIX.md
-      - products/chummer/media-factory/chummer-media-factory.design.v1.md
-      - products/chummer/media-factory/BOUNDARIES_AND_CONTRACTS.md
+    product_sources: *common_product_sources
     repo_target: .codex-design/repo/IMPLEMENTATION_SCOPE.md
     repo_source: products/chummer/projects/core.md
     review_target: .codex-design/review/REVIEW_CONTEXT.md
-    review_source: products/chummer/review/core.AGENTS.template.md
+    review_source: *common_review_source
+
   - repo: chummer-presentation
     product_target: .codex-design/product
-    product_sources:
-      - products/chummer/README.md
-      - products/chummer/VISION.md
-      - products/chummer/ARCHITECTURE.md
-      - products/chummer/adrs/README.md
-      - products/chummer/adrs/ADR-0001-contract-plane-canon.md
-      - products/chummer/adrs/ADR-0002-play-split-ownership.md
-      - products/chummer/adrs/ADR-0003-ui-kit-split.md
-      - products/chummer/PROGRAM_MILESTONES.yaml
-      - products/chummer/CONTRACT_SETS.yaml
-      - products/chummer/GROUP_BLOCKERS.md
-      - products/chummer/OWNERSHIP_MATRIX.md
-      - products/chummer/media-factory/chummer-media-factory.design.v1.md
-      - products/chummer/media-factory/BOUNDARIES_AND_CONTRACTS.md
+    product_sources: *common_product_sources
     repo_target: .codex-design/repo/IMPLEMENTATION_SCOPE.md
     repo_source: products/chummer/projects/presentation.md
     review_target: .codex-design/review/REVIEW_CONTEXT.md
-    review_source: products/chummer/review/presentation.AGENTS.template.md
+    review_source: *common_review_source
+
   - repo: chummer.run-services
     product_target: .codex-design/product
-    product_sources:
-      - products/chummer/README.md
-      - products/chummer/VISION.md
-      - products/chummer/ARCHITECTURE.md
-      - products/chummer/adrs/README.md
-      - products/chummer/adrs/ADR-0001-contract-plane-canon.md
-      - products/chummer/adrs/ADR-0002-play-split-ownership.md
-      - products/chummer/adrs/ADR-0004-hub-registry-split.md
-      - products/chummer/PROGRAM_MILESTONES.yaml
-      - products/chummer/CONTRACT_SETS.yaml
-      - products/chummer/GROUP_BLOCKERS.md
-      - products/chummer/OWNERSHIP_MATRIX.md
-      - products/chummer/media-factory/chummer-media-factory.design.v1.md
-      - products/chummer/media-factory/VISION_AND_MILESTONES.md
-      - products/chummer/media-factory/BOUNDARIES_AND_CONTRACTS.md
-      - products/chummer/media-factory/parts/05-asset-lifecycle-and-storage.md
-      - products/chummer/media-factory/parts/06-service-integration.md
-      - products/chummer/media-factory/milestones/M0-repo-and-contract-reset.md
-      - products/chummer/media-factory/milestones/M5-run-services-integration.md
+    product_sources: *common_product_sources
     repo_target: .codex-design/repo/IMPLEMENTATION_SCOPE.md
     repo_source: products/chummer/projects/run-services.md
     review_target: .codex-design/review/REVIEW_CONTEXT.md
-    review_source: products/chummer/review/run-services.AGENTS.template.md
+    review_source: *common_review_source
+
   - repo: chummer-play
     product_target: .codex-design/product
-    product_sources:
-      - products/chummer/README.md
-      - products/chummer/VISION.md
-      - products/chummer/ARCHITECTURE.md
-      - products/chummer/adrs/README.md
-      - products/chummer/adrs/ADR-0001-contract-plane-canon.md
-      - products/chummer/adrs/ADR-0002-play-split-ownership.md
-      - products/chummer/adrs/ADR-0003-ui-kit-split.md
-      - products/chummer/PROGRAM_MILESTONES.yaml
-      - products/chummer/CONTRACT_SETS.yaml
-      - products/chummer/GROUP_BLOCKERS.md
-      - products/chummer/OWNERSHIP_MATRIX.md
-      - products/chummer/media-factory/chummer-media-factory.design.v1.md
-      - products/chummer/media-factory/BOUNDARIES_AND_CONTRACTS.md
+    product_sources: *common_product_sources
     repo_target: .codex-design/repo/IMPLEMENTATION_SCOPE.md
     repo_source: products/chummer/projects/play.md
     review_target: .codex-design/review/REVIEW_CONTEXT.md
-    review_source: products/chummer/review/play.AGENTS.template.md
+    review_source: *common_review_source
+
   - repo: chummer-ui-kit
     product_target: .codex-design/product
-    product_sources:
-      - products/chummer/README.md
-      - products/chummer/VISION.md
-      - products/chummer/ARCHITECTURE.md
-      - products/chummer/adrs/README.md
-      - products/chummer/adrs/ADR-0001-contract-plane-canon.md
-      - products/chummer/adrs/ADR-0003-ui-kit-split.md
-      - products/chummer/PROGRAM_MILESTONES.yaml
-      - products/chummer/CONTRACT_SETS.yaml
-      - products/chummer/GROUP_BLOCKERS.md
-      - products/chummer/OWNERSHIP_MATRIX.md
-      - products/chummer/media-factory/chummer-media-factory.design.v1.md
-      - products/chummer/media-factory/BOUNDARIES_AND_CONTRACTS.md
+    product_sources: *common_product_sources
     repo_target: .codex-design/repo/IMPLEMENTATION_SCOPE.md
     repo_source: products/chummer/projects/ui-kit.md
     review_target: .codex-design/review/REVIEW_CONTEXT.md
-    review_source: products/chummer/review/ui-kit.AGENTS.template.md
+    review_source: *common_review_source
+
   - repo: chummer-hub-registry
     product_target: .codex-design/product
-    product_sources:
-      - products/chummer/README.md
-      - products/chummer/VISION.md
-      - products/chummer/ARCHITECTURE.md
-      - products/chummer/adrs/README.md
-      - products/chummer/adrs/ADR-0001-contract-plane-canon.md
-      - products/chummer/adrs/ADR-0004-hub-registry-split.md
-      - products/chummer/PROGRAM_MILESTONES.yaml
-      - products/chummer/CONTRACT_SETS.yaml
-      - products/chummer/GROUP_BLOCKERS.md
-      - products/chummer/OWNERSHIP_MATRIX.md
-      - products/chummer/media-factory/chummer-media-factory.design.v1.md
-      - products/chummer/media-factory/BOUNDARIES_AND_CONTRACTS.md
-      - products/chummer/media-factory/parts/05-asset-lifecycle-and-storage.md
+    product_sources: *common_product_sources
     repo_target: .codex-design/repo/IMPLEMENTATION_SCOPE.md
     repo_source: products/chummer/projects/hub-registry.md
     review_target: .codex-design/review/REVIEW_CONTEXT.md
-    review_source: products/chummer/review/hub-registry.AGENTS.template.md
+    review_source: *common_review_source
+
   - repo: chummer-media-factory
     product_target: .codex-design/product
-    product_sources:
-      - products/chummer/README.md
-      - products/chummer/VISION.md
-      - products/chummer/ARCHITECTURE.md
-      - products/chummer/adrs/README.md
-      - products/chummer/adrs/ADR-0001-contract-plane-canon.md
-      - products/chummer/adrs/ADR-0004-hub-registry-split.md
-      - products/chummer/PROGRAM_MILESTONES.yaml
-      - products/chummer/CONTRACT_SETS.yaml
-      - products/chummer/GROUP_BLOCKERS.md
-      - products/chummer/OWNERSHIP_MATRIX.md
-      - products/chummer/media-factory/chummer-media-factory.design.v1.md
-      - products/chummer/media-factory/VISION_AND_MILESTONES.md
-      - products/chummer/media-factory/BOUNDARIES_AND_CONTRACTS.md
-      - products/chummer/media-factory/PARTS_INDEX.md
-      - products/chummer/media-factory/parts/01-render-kernel.md
-      - products/chummer/media-factory/parts/02-document-rendering.md
-      - products/chummer/media-factory/parts/03-portrait-forge.md
-      - products/chummer/media-factory/parts/04-video-pipeline.md
-      - products/chummer/media-factory/parts/05-asset-lifecycle-and-storage.md
-      - products/chummer/media-factory/parts/06-service-integration.md
-      - products/chummer/media-factory/parts/07-observability-security-ops.md
-      - products/chummer/media-factory/milestones/M0-repo-and-contract-reset.md
-      - products/chummer/media-factory/milestones/M1-asset-kernel-and-lifecycle.md
-      - products/chummer/media-factory/milestones/M2-document-rendering.md
-      - products/chummer/media-factory/milestones/M3-portrait-forge.md
-      - products/chummer/media-factory/milestones/M4-video-pipeline.md
-      - products/chummer/media-factory/milestones/M5-run-services-integration.md
-      - products/chummer/media-factory/milestones/M6-hardening-and-release-readiness.md
+    product_sources: *common_product_sources
     repo_target: .codex-design/repo/IMPLEMENTATION_SCOPE.md
     repo_source: products/chummer/projects/media-factory.md
     review_target: .codex-design/review/REVIEW_CONTEXT.md
-    review_source: products/chummer/review/media-factory.AGENTS.template.md
+    review_source: *common_review_source
+
+validation_rules:
+  - Every active worker-driven code repo must appear in mirrors.
+  - Missing .codex-design mirror coverage is a blocker.
+  - Repo-specific implementation scopes must exist for every mirrored repo.
+  - Review context must be mirrored alongside product canon.
