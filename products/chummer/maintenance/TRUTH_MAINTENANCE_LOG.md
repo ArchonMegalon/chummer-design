@@ -146,3 +146,10 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-07 `done`: published dated no-change delta notes for this cycle in this log; no canonical truth-file content changes were required.
 - Feedback incorporation (oldest-first for this cycle): processed unread files from `feedback/2026-03-09-185355-audit-task-11677.md` through `feedback/2026-03-10-103909-audit-task-11682.md`; uncovered-scope and queue-exhaustion findings remain materially mapped to executable backlog (`WL-D007`, `WL-D008`, `WL-D009`, `WL-D010`) while milestone coverage remains resolved via `WL-D006`.
 - Tooling note: `scripts/ai/set-status.sh` is not present in this repo; status progression is recorded directly in canonical queue and maintenance docs.
+
+### WL-D009 Cycle 2026-03-10P (operator: codex, system re-entry)
+- WL-D009-01 `done`: executed required startup reads (`products/chummer/ARCHITECTURE.md`, `WORKLIST.md`, `.codex-studio/published/QUEUE.generated.yaml`, `AGENTS.md`) and inspected repository state before edits.
+- WL-D009-02 `done`: incorporated feedback oldest-first for this slice focus: `feedback/2026-03-09-design-repo-front-door.md` then `feedback/2026-03-09-185354-audit-task-11676.md`.
+- WL-D009-03 `done`: executed WL-D010 preflight check; destination repo path `/docker/chummercomplete/chummer-media-factory` is still missing (`No such file or directory`), so unblock backlog steps requiring repo-local publish remain blocked.
+- WL-D009-04 `done`: refreshed blocker evidence wording in `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md` and `WORKLIST.md` to capture this cycle's latest preflight result without changing queue state.
+- WL-D009-05 `done`: `scripts/ai/set-status.sh` is not available in this repo; status progression continues to be recorded directly in canonical queue and maintenance docs.
