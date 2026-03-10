@@ -27,7 +27,7 @@ This directory is the canonical human-readable source for Chummer's cross-repo d
 ## Architecture decisions
 - Accepted ADRs live in [adrs/README.md](/docker/chummercomplete/chummer-design/products/chummer/adrs/README.md).
 - Current canon covers contract-plane ownership, play split ownership, ui-kit split, and hub-registry split.
-- The proposed authoritative media-factory bundle lives in [products/chummer/media-factory/chummer-media-factory.design.v1.md](/docker/chummercomplete/chummer-design/products/chummer/media-factory/chummer-media-factory.design.v1.md).
+- The proposed authoritative media-factory bundle lives in [products/chummer/media-factory/PARTS_INDEX.md](/docker/chummercomplete/chummer-design/products/chummer/media-factory/PARTS_INDEX.md).
 
 ## Sync workflow
 1. Update the canonical product docs in this repo.
