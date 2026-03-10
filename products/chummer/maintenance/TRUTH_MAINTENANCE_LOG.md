@@ -285,3 +285,12 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-05 `done`: added concrete post-provisioning execution runbook commands to `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md` so WL-D010 can be completed immediately once provisioning lands.
 - WL-D009-06 `done`: `scripts/ai/set-status.sh` is not present in this repo; status progression remains recorded directly in canonical queue/worklist/maintenance docs.
 - WL-D009-07 `done`: ran `bash scripts/ai/verify.sh` for closeout in this slice; queue remains blocked only by missing `/docker/chummercomplete/chummer-media-factory` provisioning.
+
+### WL-D009 Cycle 2026-03-10AF (operator: codex, system re-entry)
+- WL-D009-01 `done`: executed required startup reads (`products/chummer/ARCHITECTURE.md`, `WORKLIST.md`, `.codex-studio/published/QUEUE.generated.yaml`, `AGENTS.md`) and inspected repository state before edits.
+- WL-D009-02 `done`: incorporated required unread feedback files in provided oldest-first order for this slice: `feedback/2026-03-10-082708-audit-task-11676.md`, then `feedback/2026-03-10-082708-audit-task-11679.md`.
+- WL-D009-03 `done`: revalidated the current slice is already materially mapped to executable backlog via `WORKLIST.md` and `products/chummer/PROGRAM_MILESTONES.yaml` (`WL-D009` truth-maintenance and `WL-D008` repo-local mirror publish).
+- WL-D009-04 `done`: removed stale generic queue-overlay lines from `.codex-studio/published/QUEUE.generated.yaml` for already-materialized scope while retaining explicit runnable items (`WL-D007`, `WL-D008`, `WL-D009`, `WL-D010`).
+- WL-D009-05 `done`: revalidated `products/chummer/OWNERSHIP_MATRIX.md`, `products/chummer/CONTRACT_SETS.yaml`, `products/chummer/GROUP_BLOCKERS.md`, and `products/chummer/PROGRAM_MILESTONES.yaml`; no canonical truth-file deltas were required for this cycle.
+- WL-D009-06 `done`: `scripts/ai/set-status.sh` is not present in this repo; status progression remains recorded directly in canonical queue/worklist/maintenance docs.
+- WL-D009-07 `done`: ran `bash scripts/ai/verify.sh` for this cycle before completion handoff (result: `ok`).
