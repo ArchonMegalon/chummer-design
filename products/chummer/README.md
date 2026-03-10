@@ -22,6 +22,7 @@ This directory is the canonical human-readable source for Chummer's cross-repo d
 - extract the shared UI kit
 - extract hub registry
 - materialize media-factory as the dedicated render and asset-lifecycle repo
+- carry the split wave through long-range repo completion in [LONG_RANGE_ROADMAP_SET.md](/docker/chummercomplete/chummer-design/products/chummer/LONG_RANGE_ROADMAP_SET.md)
 
 ## Architecture decisions
 - Accepted ADRs live in [adrs/README.md](/docker/chummercomplete/chummer-design/products/chummer/adrs/README.md).
