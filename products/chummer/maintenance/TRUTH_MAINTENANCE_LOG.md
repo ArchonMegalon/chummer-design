@@ -111,3 +111,10 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-05 `done`: updated `WORKLIST.md` status for `WL-D010` from `queued` to `blocked` to match executable queue truth and current provisioning state.
 - WL-D009-06 `done`: `scripts/ai/set-status.sh` is not present in this repo; requirement was followed by recording status transitions directly in canonical queue docs.
 - WL-D009-07 `done`: ran `bash scripts/ai/verify.sh` for this cycle before completion handoff.
+
+### WL-D009 Cycle 2026-03-10L (operator: codex, system re-entry)
+- WL-D009-01 `done`: executed required startup reads (`products/chummer/ARCHITECTURE.md`, `WORKLIST.md`, `.codex-studio/published/QUEUE.generated.yaml`, `AGENTS.md`) and inspected repository state before edits.
+- WL-D009-02 `done`: incorporated unread feedback oldest-first for this slice focus (`feedback/2026-03-09-design-repo-front-door.md` through `feedback/2026-03-10-103909-audit-task-11682.md`) and revalidated that milestone coverage completion is already materialized as `WL-D006` (`done`) in both `WORKLIST.md` and `products/chummer/PROGRAM_MILESTONES.yaml`.
+- WL-D009-03 `done`: removed stale queue re-entry "Finish milestone coverage modeling for design so ETA and completion truth are no longer partial." from `.codex-studio/published/QUEUE.generated.yaml` to prevent re-queuing already completed milestone-coverage scope.
+- WL-D009-04 `done`: confirmed remaining queue items still point to unresolved executable backlog (`WL-D007`, `WL-D008`, `WL-D009`, `WL-D010`) rather than completed milestone-coverage work.
+- WL-D009-05 `done`: `scripts/ai/set-status.sh` is not available in this repo; status progression continues to be captured directly in canonical queue and maintenance logs.
