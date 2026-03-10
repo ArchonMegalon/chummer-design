@@ -22,6 +22,7 @@ Start here for:
 - `products/chummer/CONTRACT_SETS.yaml`: current contract canon registry
 - `products/chummer/GROUP_BLOCKERS.md`: current group blockers
 - `products/chummer/OWNERSHIP_MATRIX.md`: repo authority map
+- `products/chummer/adrs/*.md`: accepted architecture decisions for split and contract canon
 - `products/chummer/review/*.md`: review-guidance templates for code repos
 - `products/chummer/sync/*.yaml`: Fleet mirror rules and publish manifest
 

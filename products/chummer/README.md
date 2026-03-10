@@ -22,6 +22,10 @@ This directory is the canonical human-readable source for Chummer's cross-repo d
 - extract hub registry
 - extract media factory after render-versus-narrative cleanup
 
+## Architecture decisions
+- Accepted ADRs live in [adrs/README.md](/docker/chummercomplete/chummer-design/products/chummer/adrs/README.md).
+- Current canon covers contract-plane ownership, play split ownership, ui-kit split, and hub-registry split.
+
 ## Sync workflow
 1. Update the canonical product docs in this repo.
 2. Approve the design change here before any code-repo mirror publish.

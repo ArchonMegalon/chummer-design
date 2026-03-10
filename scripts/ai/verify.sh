@@ -8,6 +8,11 @@ for path in \
   products/chummer/README.md \
   products/chummer/VISION.md \
   products/chummer/ARCHITECTURE.md \
+  products/chummer/adrs/README.md \
+  products/chummer/adrs/ADR-0001-contract-plane-canon.md \
+  products/chummer/adrs/ADR-0002-play-split-ownership.md \
+  products/chummer/adrs/ADR-0003-ui-kit-split.md \
+  products/chummer/adrs/ADR-0004-hub-registry-split.md \
   products/chummer/PROGRAM_MILESTONES.yaml \
   products/chummer/CONTRACT_SETS.yaml \
   products/chummer/GROUP_BLOCKERS.md \
