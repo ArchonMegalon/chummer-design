@@ -25,7 +25,7 @@ Execution order:
 | WL-D007-04 | blocked | chummer-play | `products/chummer/review/play.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | drift detected on `2026-03-10T13:27:49Z` (`source_sha256` != `target_sha256`); attempted republish failed with `Permission denied` for `/docker/chummercomplete/chummer-play/.codex-design/review/REVIEW_CONTEXT.md` |
 | WL-D007-05 | blocked | chummer-ui-kit | `products/chummer/review/ui-kit.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | drift detected on `2026-03-10T13:27:49Z` (`source_sha256` != `target_sha256`); attempted republish failed with `Permission denied` for `/docker/chummercomplete/chummer-ui-kit/.codex-design/review/REVIEW_CONTEXT.md` |
 | WL-D007-06 | blocked | chummer-hub-registry | `products/chummer/review/hub-registry.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | drift detected on `2026-03-10T13:27:49Z` (`source_sha256` != `target_sha256`); attempted republish failed with `Permission denied` for `/docker/chummercomplete/chummer-hub-registry/.codex-design/review/REVIEW_CONTEXT.md` |
-| WL-D007-07 | blocked | chummer-media-factory | `products/chummer/review/media-factory.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | blocked: destination repo path `/docker/chummercomplete/chummer-media-factory` not present as of `2026-03-10T13:27:49Z`; owner: fleet/repo-provisioning |
+| WL-D007-07 | blocked | chummer-media-factory | `products/chummer/review/media-factory.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | blocked: destination repo path `/docker/chummercomplete/chummer-media-factory` not present as of `2026-03-10T13:38:14Z`; owner: fleet/repo-provisioning |
 
 Completion gate:
 1. Each row has publish evidence with date.
