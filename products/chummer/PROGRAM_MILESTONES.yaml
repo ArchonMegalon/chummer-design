@@ -102,7 +102,7 @@ groups:
     - milestone_id: P4
       worklist_id: WL-D009
       objective: Keep ownership matrix, contract canon, blockers, and milestone truth current throughout the split wave with dated maintenance updates.
-      status: queued
+      status: in_progress
       backlog_ref: products/chummer/sync/TRUTH_MAINTENANCE_BACKLOG.md
     - milestone_id: P4
       worklist_id: WL-D010
