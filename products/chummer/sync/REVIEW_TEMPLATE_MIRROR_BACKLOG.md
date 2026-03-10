@@ -19,12 +19,12 @@ Execution order:
 
 | Backlog ID | Status | Target Repo | Mirror Source (design repo) | Mirror Target (code repo) | Publish Evidence |
 |---|---|---|---|---|---|
-| WL-D007-01 | done | chummer-core-engine | `products/chummer/review/core.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | publish ref `03eb14f4`; checksum parity reconfirmed on 2026-03-10 |
-| WL-D007-02 | done | chummer-presentation | `products/chummer/review/presentation.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | publish ref `1ec793aa`; checksum parity reconfirmed on 2026-03-10 current cycle |
-| WL-D007-03 | done | chummer.run-services | `products/chummer/review/run-services.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | publish ref `00d81d0d`; checksum parity reconfirmed on 2026-03-10 current cycle |
-| WL-D007-04 | done | chummer-play | `products/chummer/review/play.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | publish ref `8074e73f`; checksum parity reconfirmed on 2026-03-10 current cycle |
-| WL-D007-05 | done | chummer-ui-kit | `products/chummer/review/ui-kit.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | publish ref `3a2278d5`; checksum parity reconfirmed on 2026-03-10 |
-| WL-D007-06 | done | chummer-hub-registry | `products/chummer/review/hub-registry.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | publish ref `5638bd69`; checksum parity reconfirmed on 2026-03-10 |
+| WL-D007-01 | done | chummer-core-engine | `products/chummer/review/core.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | publish ref `c2b7d728`; checksum parity reconfirmed on 2026-03-10 current cycle |
+| WL-D007-02 | done | chummer-presentation | `products/chummer/review/presentation.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | publish ref `cec98f7d`; checksum parity reconfirmed on 2026-03-10 current cycle |
+| WL-D007-03 | done | chummer.run-services | `products/chummer/review/run-services.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | publish ref `2bb7c6e9`; checksum parity reconfirmed on 2026-03-10 current cycle |
+| WL-D007-04 | done | chummer-play | `products/chummer/review/play.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | publish ref `05bc1a01`; checksum parity reconfirmed on 2026-03-10 current cycle |
+| WL-D007-05 | done | chummer-ui-kit | `products/chummer/review/ui-kit.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | publish ref `4b193227`; checksum parity reconfirmed on 2026-03-10 current cycle |
+| WL-D007-06 | done | chummer-hub-registry | `products/chummer/review/hub-registry.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | publish ref `6226f79b`; checksum parity reconfirmed on 2026-03-10 current cycle |
 | WL-D007-07 | blocked | chummer-media-factory | `products/chummer/review/media-factory.AGENTS.template.md` | `.codex-design/review/REVIEW_CONTEXT.md` | blocked: destination repo path `/docker/chummercomplete/chummer-media-factory` not present; owner: fleet/repo-provisioning |
 
 Completion gate:
