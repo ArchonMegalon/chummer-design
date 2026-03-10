@@ -187,3 +187,12 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-05 `done`: revalidated `products/chummer/GROUP_BLOCKERS.md`; blocker ownership/status remains current for split-wave tracking.
 - WL-D009-06 `done`: revalidated `products/chummer/PROGRAM_MILESTONES.yaml`; `as_of_date` remains `2026-03-10`, and executable queue mapping for uncovered-scope mirror publication remains materialized via `WL-D008` (with `WL-D009` in progress and `WL-D010` blocked on media-factory provisioning).
 - WL-D009-07 `done`: published this cycle as an explicit no-change delta run for ownership matrix, contract canon, blockers, and milestone registry; `scripts/ai/set-status.sh` is not available in this repo, so status updates remain documented in canonical queue/maintenance files.
+
+### WL-D009 Cycle 2026-03-10U (operator: codex, system re-entry)
+- WL-D009-01 `done`: executed required startup reads (`products/chummer/ARCHITECTURE.md`, `WORKLIST.md`, `.codex-studio/published/QUEUE.generated.yaml`, `AGENTS.md`) and inspected repository state before edits.
+- WL-D009-02 `done`: processed unread feedback files oldest-first through `feedback/2026-03-10-111344-audit-task-11681.md`; findings remain repeated uncovered-scope/queue overlays that are already mapped to executable backlog (`WL-D007`, `WL-D008`, `WL-D009`, `WL-D010`).
+- WL-D009-03 `done`: executed WL-D010 preflight check and reconfirmed the destination repo `/docker/chummercomplete/chummer-media-factory` is still missing in this workspace (`repo_missing`).
+- WL-D009-04 `done`: revalidated source template checksum for `products/chummer/review/media-factory.AGENTS.template.md` as `672bb3a8b521decc9e79aad24c6c679d3d5f43879bac99565e9c8001bcf46697` (unchanged).
+- WL-D009-05 `done`: refreshed blocked-state evidence wording for WL-D010 in `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md` and `WORKLIST.md` to capture this cycle's preflight re-run.
+- WL-D009-06 `done`: `scripts/ai/set-status.sh` and `scripts/ai/verify.sh` are not present in this repo; status progression remains recorded directly in canonical queue/worklist/log docs.
+- WL-D009-07 `done`: closed this cycle as a blocked-but-executed queue pass for `chummer-media-factory`; remaining action is provisioning the repo checkout, then running WL-D010-02..05.
