@@ -384,3 +384,11 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-04 `done`: revalidated source template checksum for `products/chummer/review/media-factory.AGENTS.template.md` as `672bb3a8b521decc9e79aad24c6c679d3d5f43879bac99565e9c8001bcf46697` (unchanged).
 - WL-D009-05 `done`: refreshed current-cycle blocked evidence in `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md`, `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_BACKLOG.md`, `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_PUBLISH_EVIDENCE.md`, and `WORKLIST.md`.
 - WL-D009-06 `done`: `scripts/ai/set-status.sh` and `scripts/ai/verify.sh` are not present in this repo, so status and verification remain recorded via canonical queue/worklist/maintenance evidence only.
+
+### WL-D009 Cycle 2026-03-10AQ (operator: codex, system re-entry)
+- WL-D009-01 `done`: executed required startup reads (`products/chummer/ARCHITECTURE.md`, `WORKLIST.md`, `.codex-studio/published/QUEUE.generated.yaml`, `AGENTS.md`) and inspected repository state before edits; left unrelated in-progress user changes untouched.
+- WL-D009-02 `done`: incorporated required unread feedback files in provided order for this slice: `feedback/2026-03-10-082708-audit-task-11676.md`, then `feedback/2026-03-10-082708-audit-task-11679.md`; both findings remain materially covered by active executable backlog (`WL-D007`, `WL-D008`, `WL-D010`).
+- WL-D009-03 `done`: executed the largest sandbox-safe WL-D010 step by rerunning preflight at `2026-03-10T18:23:38Z`; `/docker/chummercomplete/chummer-media-factory` is still missing, so WL-D010-02..05 remain blocked by repo provisioning.
+- WL-D009-04 `done`: appended the current blocked WL-D007-07 cycle to `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_PUBLISH_EVIDENCE.md` and refreshed blocked-state timestamps in `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md` and `WORKLIST.md`.
+- WL-D009-05 `done`: reconfirmed the source template checksum for `products/chummer/review/media-factory.AGENTS.template.md` remains `672bb3a8b521decc9e79aad24c6c679d3d5f43879bac99565e9c8001bcf46697`.
+- WL-D009-06 `done`: `scripts/ai/set-status.sh` is not present in this repo; status progression remains recorded directly in canonical queue/worklist/maintenance docs.
