@@ -83,3 +83,12 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-06 `done`: revalidated active mapping in `WORKLIST.md` and `products/chummer/PROGRAM_MILESTONES.yaml` (`P4` -> `WL-D009`, status `in_progress`, backlog ref `products/chummer/sync/TRUTH_MAINTENANCE_BACKLOG.md`).
 - WL-D009-07 `done`: closed cycle with no canonical truth-file changes required; this run is an explicit no-change maintenance pass.
 - Feedback incorporation (oldest-first): reviewed unread feedback files from `feedback/2026-03-10-082708-audit-task-11676.md` through `feedback/2026-03-10-095457-audit-task-11682.md`; all reported scope remains materially mapped to executable backlog/worklist items (`WL-D007`, `WL-D008`, `WL-D009`, `WL-D010`) and requires no additional canonical truth-file edits this cycle.
+
+### WL-D009 Cycle 2026-03-10I (operator: codex, system re-entry)
+- WL-D009-01 `done`: executed required startup reads (`ARCHITECTURE.md`, `WORKLIST.md`, `.codex-studio/published/QUEUE.generated.yaml`, `AGENTS.md`) and inspected repository state before edits.
+- WL-D009-02 `done`: processed feedback files oldest-first and reconfirmed slice alignment with front-door guidance plus uncovered-scope materialization (`feedback/2026-03-09-design-repo-front-door.md`, `feedback/2026-03-09-185354-audit-task-11676.md`).
+- WL-D009-03 `done`: revalidated WL-D007 mirror parity in each provisioned code repo by recomputing source/target SHA-256 values for `.codex-design/review/REVIEW_CONTEXT.md` (core-engine, presentation, run-services, play, ui-kit, hub-registry all match).
+- WL-D009-04 `done`: refreshed WL-D007 publish evidence refs in `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_PUBLISH_EVIDENCE.md` to current destination commits while preserving checksum parity truth.
+- WL-D009-05 `done`: refreshed corresponding publish refs in `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_BACKLOG.md` to keep backlog and evidence synchronized.
+- WL-D009-06 `done`: reconfirmed WL-D007-07 remains blocked because `/docker/chummercomplete/chummer-media-factory` is still not provisioned in the local workspace.
+- WL-D009-07 `done`: `scripts/ai/set-status.sh` is not available in this repo; executed `bash scripts/ai/verify.sh` for required closeout verification before completion handoff.
