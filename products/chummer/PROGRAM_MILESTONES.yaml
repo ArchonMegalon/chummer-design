@@ -78,12 +78,16 @@ groups:
       - media seam ownership still shared with run-services
     auditor_publication:
       candidate_id: 35
-      finding_key: group.milestone_coverage_incomplete
+      finding_key: group.milestone_coverage_complete
       title: Complete group milestone registry
       detail: Finish group milestone mapping for chummer-vnext and tie tasks to group
         phases.
       severity: medium
       published_at: '2026-03-09T12:56:33Z'
+      resolution_status: resolved
+      resolved_at: '2026-03-10'
+      resolution_note: Milestone registry coverage is complete; completion/ETA/owner/blocker
+        truth is published for all active milestones.
     executable_queue:
     - milestone_id: P4
       worklist_id: WL-D006
@@ -97,7 +101,7 @@ groups:
     - milestone_id: P4
       worklist_id: WL-D008
       objective: Publish approved design mirror subsets into each code repo for worker execution and GitHub review against repo-local canon.
-      status: queued
+      status: blocked
       backlog_ref: products/chummer/sync/LOCAL_MIRROR_PUBLISH_BACKLOG.md
     - milestone_id: P4
       worklist_id: WL-D009
