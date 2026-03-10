@@ -64,3 +64,12 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-06 `done`: removed stale completed item "Finish milestone coverage modeling for design so ETA and completion truth are no longer partial." from `.codex-studio/published/QUEUE.generated.yaml` to avoid re-queuing already completed WL-D006 work.
 - WL-D009-07 `done`: cycle closed with milestone coverage truth complete and queue/worklist mapping synchronized.
 - Feedback incorporation (oldest-first): reviewed all files in `feedback/` from `2026-03-09-185354-audit-task-11676.md` through `2026-03-10-095457-audit-task-11682.md`; this cycle specifically resolves repeated `11682` milestone-coverage re-entry by removing stale incomplete signals while retaining executable backlog for still-open mirror scope (`WL-D007`, `WL-D008`, `WL-D009`, `WL-D010`).
+
+### WL-D009 Cycle 2026-03-10G (operator: codex, system re-entry)
+- WL-D009-01 `done`: opened a targeted cycle for auditor task `11676` queue re-entry on repo-local mirror publication scope.
+- WL-D009-02 `done`: revalidated that executable queue mapping already exists and remains active via `WORKLIST.md` `WL-D008` and `products/chummer/PROGRAM_MILESTONES.yaml` (`P4` -> `WL-D008`, status `blocked`, backlog ref `products/chummer/sync/LOCAL_MIRROR_PUBLISH_BACKLOG.md`).
+- WL-D009-03 `done`: revalidated runnable backlog and evidence are already published at `products/chummer/sync/LOCAL_MIRROR_PUBLISH_BACKLOG.md` and `products/chummer/sync/LOCAL_MIRROR_PUBLISH_EVIDENCE.md`, including explicit blocked-owner/unblock conditions for unresolved repos.
+- WL-D009-04 `done`: removed stale queue overlay lines for the already-materialized `11676` scope from `.codex-studio/published/QUEUE.generated.yaml` (both "Publish or append runnable backlog..." and "Add milestone mapping or executable queue work..." variants).
+- WL-D009-05 `done`: incorporated unread feedback oldest-first, including `feedback/2026-03-09-design-repo-front-door.md` and `feedback/2026-03-09-185354-audit-task-11676.md`, confirming scope is materially covered by `WL-D008` plus mirror publish evidence.
+- WL-D009-06 `done`: no canonical ownership/contract/blocker/milestone truth-file deltas were required for this slice beyond queue overlay de-duplication.
+- WL-D009-07 `done`: cycle closed with the current slice materialized via existing milestone mapping/executable backlog, with only stale queue re-entry removed.
