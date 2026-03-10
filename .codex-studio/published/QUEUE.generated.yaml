@@ -4,6 +4,8 @@ items:
 - Add milestone mapping or executable queue work for Review-guidance templates still need to be mirrored into the relevant code repos before review becomes fully design-aware..
 - Publish or append runnable backlog for Ownership matrix, contract canon, blockers, and milestone truth still need to be kept current as the Chummer split wave progresses..
 - Add milestone mapping or executable queue work for Ownership matrix, contract canon, blockers, and milestone truth still need to be kept current as the Chummer split wave progresses..
+- Publish or append runnable backlog for The new design repo exists, but it still needs repo-local mirror publishing into code repos for workers and GitHub review..
+- Add milestone mapping or executable queue work for The new design repo exists, but it still needs repo-local mirror publishing into code repos for workers and GitHub review..
 - Execute remaining WL-D007 review-template mirror backlog item WL-D007-07 (chummer-media-factory) after repo provisioning, then append publish evidence in `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_PUBLISH_EVIDENCE.md`.
 - Execute WL-D009 split-wave truth-maintenance backlog from `products/chummer/sync/TRUTH_MAINTENANCE_BACKLOG.md` and append current-cycle change/no-change evidence in `products/chummer/maintenance/TRUTH_MAINTENANCE_LOG.md`.
 - Execute WL-D008 local-mirror publish backlog from `products/chummer/sync/LOCAL_MIRROR_PUBLISH_BACKLOG.md` and publish per-repo evidence for WL-D008-01 through WL-D008-07.

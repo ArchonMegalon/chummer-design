@@ -153,3 +153,11 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-03 `done`: executed WL-D010 preflight check; destination repo path `/docker/chummercomplete/chummer-media-factory` is still missing (`No such file or directory`), so unblock backlog steps requiring repo-local publish remain blocked.
 - WL-D009-04 `done`: refreshed blocker evidence wording in `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md` and `WORKLIST.md` to capture this cycle's latest preflight result without changing queue state.
 - WL-D009-05 `done`: `scripts/ai/set-status.sh` is not available in this repo; status progression continues to be recorded directly in canonical queue and maintenance docs.
+
+### WL-D009 Cycle 2026-03-10Q (operator: codex, system re-entry)
+- WL-D009-01 `done`: executed required startup reads (`products/chummer/ARCHITECTURE.md`, `WORKLIST.md`, `.codex-studio/published/QUEUE.generated.yaml`, `AGENTS.md`) and inspected repository state before edits.
+- WL-D009-02 `done`: incorporated unread feedback oldest-first for this slice, starting with `feedback/2026-03-09-design-repo-front-door.md` and `feedback/2026-03-09-185354-audit-task-11676.md`, and continuing through current 2026-03-10 audit re-entry files.
+- WL-D009-03 `done`: revalidated that milestone coverage modeling is already complete and materialized as `WL-D006` (`done`) in both `WORKLIST.md` and `products/chummer/PROGRAM_MILESTONES.yaml` (`milestone_coverage_complete: true`).
+- WL-D009-04 `done`: removed stale queue overlay item "Finish milestone coverage modeling for design so ETA and completion truth are no longer partial." from `.codex-studio/published/QUEUE.generated.yaml` to prevent re-queueing already completed scope.
+- WL-D009-05 `done`: confirmed remaining queue entries still map to unresolved executable backlog (`WL-D007`, `WL-D008`, `WL-D009`, `WL-D010`) and require no new milestone-registry rows.
+- WL-D009-06 `done`: `scripts/ai/set-status.sh` is not present in this repo; status tracking remains captured in canonical queue/worklist/log docs.
