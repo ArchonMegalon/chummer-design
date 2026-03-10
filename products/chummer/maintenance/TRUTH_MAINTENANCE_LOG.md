@@ -239,3 +239,11 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-06 `done`: revalidated `products/chummer/PROGRAM_MILESTONES.yaml`; `as_of_date` remains `2026-03-10` and executable queue mapping for `WL-D009` remains `in_progress`, consistent with `WORKLIST.md`.
 - WL-D009-07 `done`: removed stale queue-overlay duplication for review-guidance template materialization from `.codex-studio/published/QUEUE.generated.yaml`; concrete executable backlog items remain (`WL-D007`, `WL-D008`, `WL-D009`).
 - Tooling note: `scripts/ai/set-status.sh` is not present in this repo; verification executed via `bash scripts/ai/verify.sh` for closeout.
+
+### WL-D009 Cycle 2026-03-10AA (operator: codex, system re-entry)
+- WL-D009-01 `done`: executed required startup reads (`products/chummer/ARCHITECTURE.md`, `WORKLIST.md`, `.codex-studio/published/QUEUE.generated.yaml`, `AGENTS.md`) and inspected repository state before edits.
+- WL-D009-02 `done`: incorporated required feedback in provided order for this slice: `feedback/2026-03-10-082708-audit-task-11676.md`, then `feedback/2026-03-10-082708-audit-task-11679.md`.
+- WL-D009-03 `done`: revalidated review-guidance-template mirror scope remains materially covered by runnable backlog `WL-D007` (`products/chummer/sync/REVIEW_TEMPLATE_MIRROR_BACKLOG.md`) plus unblock queue `WL-D010` (`products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md`).
+- WL-D009-04 `done`: removed stale generic queue-overlay duplication for review-guidance template mirror scope from `.codex-studio/published/QUEUE.generated.yaml` while keeping explicit runnable items.
+- WL-D009-05 `done`: confirmed worklist mapping remains active and non-duplicative (`WORKLIST.md`: `WL-D007` blocked only on media-factory provisioning; `WL-D010` blocked pending provisioning).
+- Tooling note: `scripts/ai/set-status.sh` is not present in this repo; verification executed via `bash scripts/ai/verify.sh` for closeout.
