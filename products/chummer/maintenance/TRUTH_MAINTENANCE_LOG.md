@@ -196,3 +196,10 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-05 `done`: refreshed blocked-state evidence wording for WL-D010 in `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md` and `WORKLIST.md` to capture this cycle's preflight re-run.
 - WL-D009-06 `done`: `scripts/ai/set-status.sh` and `scripts/ai/verify.sh` are not present in this repo; status progression remains recorded directly in canonical queue/worklist/log docs.
 - WL-D009-07 `done`: closed this cycle as a blocked-but-executed queue pass for `chummer-media-factory`; remaining action is provisioning the repo checkout, then running WL-D010-02..05.
+
+### WL-D009 Cycle 2026-03-10V (operator: codex, system re-entry)
+- WL-D009-01 `done`: executed required startup reads (`products/chummer/ARCHITECTURE.md`, `WORKLIST.md`, `.codex-studio/published/QUEUE.generated.yaml`, `AGENTS.md`) and inspected repository state before edits.
+- WL-D009-02 `done`: incorporated unread feedback oldest-first for this cycle from `feedback/2026-03-10-120116-audit-task-11676.md` through `feedback/2026-03-10-120116-audit-task-11682.md`, then `feedback/2026-03-10-public-chummer-program-audit.md`.
+- WL-D009-03 `done`: revalidated review-guidance mirror scope for this slice and confirmed runnable backlog is already materialized in `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_BACKLOG.md` (`WL-D007`) plus unblock queue `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md` (`WL-D010`).
+- WL-D009-04 `done`: confirmed active worklist mapping remains explicit and non-duplicative in `WORKLIST.md` (`WL-D007` blocked on `chummer-media-factory` provisioning; `WL-D010` blocked until provisioning lands).
+- WL-D009-05 `done`: `scripts/ai/set-status.sh` is not available in this repo; status progression for this slice remains captured in canonical queue/worklist/maintenance docs.
