@@ -238,6 +238,14 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-05 `done`: revalidated `products/chummer/GROUP_BLOCKERS.md`; blocker ownership/status remains current for split-wave tracking.
 - WL-D009-06 `done`: revalidated `products/chummer/PROGRAM_MILESTONES.yaml`; `as_of_date` remains `2026-03-10` and executable queue mapping for `WL-D009` remains `in_progress`, consistent with `WORKLIST.md`.
 - WL-D009-07 `done`: removed stale queue-overlay duplication for review-guidance template materialization from `.codex-studio/published/QUEUE.generated.yaml`; concrete executable backlog items remain (`WL-D007`, `WL-D008`, `WL-D009`).
+
+### WL-D010 Cycle 2026-03-10AC (operator: codex, system re-entry)
+- WL-D010-01 `blocked`: re-ran the media-factory provisioning preflight at `2026-03-10T18:30:09Z`; `/docker/chummercomplete/chummer-media-factory` is still absent, so no `publish_ref` can be recorded yet.
+- WL-D010-02 `blocked`: publish step remains blocked because the destination repo checkout and `.codex-design/review/REVIEW_CONTEXT.md` target do not exist.
+- WL-D010-03 `blocked`: checksum parity cannot be computed for the destination file; source template SHA-256 remains `672bb3a8b521decc9e79aad24c6c679d3d5f43879bac99565e9c8001bcf46697`.
+- WL-D010-04 `blocked`: `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_BACKLOG.md` and `WORKLIST.md` remain blocked, but their timestamps were refreshed to the current preflight cycle so the canonical queue state stays current.
+- WL-D010-05 `done`: `scripts/ai/set-status.sh` is not present in this repo; verification executed via `bash scripts/ai/verify.sh` after the doc refresh and the result was `ok`.
+- Feedback incorporation: `feedback/2026-03-10-082708-audit-task-11676.md` and `feedback/2026-03-10-082708-audit-task-11679.md` remain materially satisfied because uncovered review-template mirror scope is still explicitly queued via `WL-D010` with current-cycle blocked-state evidence.
 - Tooling note: `scripts/ai/set-status.sh` is not present in this repo; verification executed via `bash scripts/ai/verify.sh` for closeout.
 
 ### WL-D009 Cycle 2026-03-10AA (operator: codex, system re-entry)
