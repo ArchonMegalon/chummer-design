@@ -35,3 +35,7 @@ Completion gate:
 Current blocker and owner:
 - WL-D007-01..06 owner: worker with sibling-repo `.codex-design/review` write access; unblock by granting write access and re-running publish copy + checksum verification.
 - WL-D007-07 owner: fleet/repo-provisioning; unblock by provisioning `/docker/chummercomplete/chummer-media-factory` and then executing `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md`.
+
+Unblock queue links:
+- WL-D007-01..06: `products/chummer/sync/REVIEW_TEMPLATE_ACCESS_UNBLOCK_BACKLOG.md` (WL-D011-01..05)
+- WL-D007-07: `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md` (WL-D010-01..05)
