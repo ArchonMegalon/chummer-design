@@ -2,7 +2,6 @@ mode: prepend
 items:
 - Execute WL-D007 review-template mirror backlog from `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_BACKLOG.md` and publish per-repo evidence for WL-D007-01 through WL-D007-07.
 - Publish or append runnable backlog for Review-guidance templates still need to be mirrored into the relevant code repos before review becomes fully design-aware..
-- Add milestone mapping or executable queue work for Review-guidance templates still need to be mirrored into the relevant code repos before review becomes fully design-aware..
 - Publish or append runnable backlog for Ownership matrix, contract canon, blockers, and milestone truth still need to be kept current as the Chummer split wave progresses..
 - Add milestone mapping or executable queue work for Ownership matrix, contract canon, blockers, and milestone truth still need to be kept current as the Chummer split wave progresses..
 - Finish milestone coverage modeling for design so ETA and completion truth are no longer partial.
