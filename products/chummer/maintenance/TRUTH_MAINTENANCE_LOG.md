@@ -126,3 +126,12 @@ Purpose: dated execution log for WL-D009 split-wave truth maintenance cycles.
 - WL-D009-04 `done`: removed stale duplicate queue overlay lines for the already-materialized `11676` scope from `.codex-studio/published/QUEUE.generated.yaml` ("Publish or append runnable backlog..." and "Add milestone mapping or executable queue work..." variants).
 - WL-D009-05 `done`: no additional worklist or milestone rows were added because this slice is already covered by active backlog plus published evidence in `products/chummer/sync/LOCAL_MIRROR_PUBLISH_EVIDENCE.md`; remaining execution is blocked on sibling-repo write access and media-factory provisioning.
 - WL-D009-06 `done`: `scripts/ai/set-status.sh` is not available in this repo; status changes were captured in canonical queue and maintenance docs per repo policy.
+
+### WL-D009 Cycle 2026-03-10N (operator: codex, system re-entry)
+- WL-D009-01 `done`: executed required startup reads (`products/chummer/ARCHITECTURE.md`, `WORKLIST.md`, `.codex-studio/published/QUEUE.generated.yaml`, `AGENTS.md`) and inspected repository state before edits.
+- WL-D009-02 `done`: revalidated `products/chummer/OWNERSHIP_MATRIX.md`; no ownership-boundary or forbidden-dependency drift detected.
+- WL-D009-03 `done`: revalidated `products/chummer/CONTRACT_SETS.yaml`; no contract-family ownership or package-id drift detected.
+- WL-D009-04 `done`: revalidated `products/chummer/GROUP_BLOCKERS.md`; blocker ownership/status remains current for split-wave tracking.
+- WL-D009-05 `done`: reconciled milestone truth in `products/chummer/PROGRAM_MILESTONES.yaml` by updating executable queue status for `WL-D010` from `queued` to `blocked` to match `WORKLIST.md` and `products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md`.
+- WL-D009-06 `done`: processed unread feedback oldest-first from `feedback/2026-03-10-082708-audit-task-11676.md` through `feedback/2026-03-10-103909-audit-task-11682.md`; confirmed reported uncovered-scope items remain materially mapped to active executable backlog (`WL-D007`, `WL-D008`, `WL-D009`, `WL-D010`) and require no additional canonical ownership/contract/blocker edits.
+- WL-D009-07 `done`: `scripts/ai/set-status.sh` is not available in this repo; ran `bash scripts/ai/verify.sh` (result: `ok`) and closed this cycle with the milestone-queue consistency delta above.
