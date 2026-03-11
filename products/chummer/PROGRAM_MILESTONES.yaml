@@ -278,3 +278,29 @@ current_release_blockers:
 - A2
 - C1
 - D1
+executable_queue:
+- id: WL-D007
+  milestone: F3
+  status: blocked
+  backlog: products/chummer/sync/REVIEW_TEMPLATE_MIRROR_BACKLOG.md
+  notes: Blocked on sibling-repo `.codex-design/review` write access and `/docker/chummercomplete/chummer-media-factory` provisioning.
+- id: WL-D008
+  milestone: F3
+  status: blocked
+  backlog: products/chummer/sync/LOCAL_MIRROR_PUBLISH_BACKLOG.md
+  notes: Blocked on sibling-repo `.codex-design` write access and run-services mirror drift until unblock scope completes.
+- id: WL-D009
+  milestone: F3
+  status: in_progress
+  backlog: products/chummer/sync/TRUTH_MAINTENANCE_BACKLOG.md
+  notes: Recurring split-wave truth-maintenance cycle with dated change/no-change evidence in maintenance log.
+- id: WL-D010
+  milestone: F3
+  status: blocked
+  backlog: products/chummer/sync/REVIEW_TEMPLATE_MIRROR_UNBLOCK_BACKLOG.md
+  notes: Blocked until `/docker/chummercomplete/chummer-media-factory` is provisioned in local workspace.
+- id: WL-D011
+  milestone: F3
+  status: blocked
+  backlog: products/chummer/sync/REVIEW_TEMPLATE_ACCESS_UNBLOCK_BACKLOG.md
+  notes: Blocked until sandbox access allows sibling-repo `.codex-design/review` writes.
