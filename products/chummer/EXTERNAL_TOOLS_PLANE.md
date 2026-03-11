@@ -51,6 +51,22 @@ Current known external-tool inventory includes:
 * Teable
 * Vizologi
 
+Current internal posture assumes every listed LTD is redeemed and activated.
+Public inventory snapshots may lag that internal state, so activation verification still gates runtime approval.
+
+## Workspace integration tiers versus vendor plan tiers
+
+Product plan tier and Chummer workspace integration tier are not the same thing.
+
+Important current distinctions:
+
+* 1min.AI - workspace integration Tier 1
+* BrowserAct - workspace integration Tier 1
+* Teable - workspace integration Tier 2, vendor license plan Tier 4
+* Paperguide - workspace integration Tier 3, vendor license plan Tier 4
+
+Chummer routing, rollout, and architectural ownership should follow workspace integration tier and system-of-record safety rules, not marketing or license-plan tier labels.
+
 ## Classification model
 
 ### Class A - Runtime-adjacent orchestration integrations

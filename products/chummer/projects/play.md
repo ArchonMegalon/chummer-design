@@ -47,3 +47,14 @@
 
 If the feature exists to make a player or GM run a live session from a dedicated play shell, it belongs here.
 If it looks like a builder, publisher, moderator, or rules engine job, it does not.
+
+
+## External integration note
+
+`chummer-play` may render upstream projections, previews, docs/help links, and provider-assisted artifact references.
+
+It must not own:
+
+* vendor credentials
+* direct provider SDK integrations
+* direct third-party API orchestration

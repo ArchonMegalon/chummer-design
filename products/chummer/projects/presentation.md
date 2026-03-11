@@ -45,3 +45,14 @@
 
 If the job is about building, browsing, comparing, moderating, or explaining on a workbench/browser/desktop surface, it belongs here.
 If the job is about live play shell behavior, it belongs in `chummer-play`.
+
+
+## External integration note
+
+`chummer-presentation` may render upstream projections, previews, docs/help links, and provider-assisted artifact references.
+
+It must not own:
+
+* vendor credentials
+* direct provider SDK integrations
+* direct third-party API orchestration

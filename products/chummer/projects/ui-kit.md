@@ -46,3 +46,13 @@
 
 If a component should be shared by workbench and play, it belongs here.
 If it requires domain DTOs or service calls to exist, it probably does not.
+
+
+## External integration note
+
+`chummer-ui-kit` may style or present upstream provider-assisted state, but it must not own:
+
+* vendor SDK integrations
+* external API clients
+* provider routing logic
+* provider receipt schemas
